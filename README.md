@@ -1,5 +1,11 @@
 # aeso-rs
 
+Read Alberta's power prices, load and generation from the AESO API as typed Rust records.
+
+![Hourly pool prices from an invented response](docs/showcase/showcase.png)
+
+*Real output on invented sample data; more in [docs/showcase.md](docs/showcase.md).*
+
 Async Rust client for the public API of the
 [AESO](https://www.aeso.ca) (Alberta Electric System Operator): pool price,
 system marginal price, Alberta internal load, live supply and demand,
@@ -146,6 +152,10 @@ redacted it from all output. Nothing is feature-gated: every method passed.
 
 GPL-3.0-or-later. Not affiliated with or endorsed by the AESO. Respect AESO's
 terms of use (non-commercial, personal or educational use unless authorised).
+
+## Related crates
+
+No crate on crates.io covers AESO. Checked on crates.io 2026-12-24.
 
 ## Terms, attribution and notices
 
